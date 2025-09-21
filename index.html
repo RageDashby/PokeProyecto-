@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Inicio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="admin-container">
+        <!--Barra de navegacion-->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo"><i class="fas fa-store"></i> PokeStore</div>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="index.html" class="active"><i class="fas fa-home"></i> Inicio</a></li>
+                <li><a href="paginas/pokeDex.html"><i class="fa-solid fa-dragon"></i> PokeDex</a></li>
+                <li><a href="paginas/formularioDinamicos.html"><i class="fas fa-plus-circle"></i> Formularios</a></li>
+                <li><a href="#"><i class="fas fa-users"></i> Carrito</a></li>
+                <li><a href="#"><i class="fas fa-cog"></i> Iniciar Sesión</a></li>
+                <li><a href="#"><i class="fas fa-user-plus"></i> Registrarse</a></li>
+            </ul>
+        </aside>
+        <!--Contenido Princpal -->
+        <div class="page-header">
+            <!--Boton de hamburguesa para modo responsive-->
+            <button class="hamburger-btn" id="hamburger-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <h1 class="page-title">Panel de Productos</h1>
+            <div class="user-menu">
+                <button class="btn btn-outline btn-sm">
+                    <i class="fas fa-user"></i> Mi Cuenta
+                </button>
+            </div>
+        </div>
+        <!--Introduccion al rpoyecto-->
+        <div class="card">
+            <div class="card-header">
+                <h2 class="card-title">Bienvenido a PokeStore</h2>
+            </div>
+            <div class="intro-content">
+                <p>PokeStore es tu tienda en línea para productos tecnologicos y coleccionables Pokemon.</p>
+                <h3>Explora nuestras secciones:</h3>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <i class="fa-solid fa-dragon"></i>
+                        <h4>PokeDex</h4>
+                        <p>Descubre informacion detallada de tus Pokémon favoritos gracias a nuestra conexion con la
+                            PokeAPI.</p>
+                        <a href="paginas/pokeDex.html" class="btn btn-primary">Explorar PokeDex</a>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-plus-circle"></i>
+                        <h4>Formularios Dinámicos</h4>
+                        <p>Crea y personaliza productos tecnologicos con nuestro generador de formularios dinamicos.</p>
+                        <a href="paginas/formularioDinamicos.html" class="btn btn-primary">Crear Productos</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </main>
+    </div>
+    <script src="js/script.js"></script>
+    <script src="js/menu.js"></script>
+</body>
+</html>

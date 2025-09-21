@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - PokeDex</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/styleDex.css">
+</head>
+<body>
+    <div class="admin-container">
+        <!--Navegacion-->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-logo"><i class="fas fa-store"></i> PokeStore</div>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="../index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                <li><a href="pokeDex.html" class="active"><i class="fa-solid fa-dragon"></i> PokeDex</a></li>
+                <li><a href="formularioDinamicos.html"><i class="fas fa-plus-circle"></i> Formularios</a></li>
+                <li><a href="#"><i class="fas fa-users"></i> Carrito</a></li>
+                <li><a href="#"><i class="fas fa-cog"></i> Iniciar Sesión</a></li>
+                <li><a href="#"><i class="fas fa-user-plus"></i> Registrarse</a></li>
+            </ul>
+        </aside>
+        <!--Contenido Principal-->
+        <div class="page-header">
+            <!--Boton de hamburguesa para modo respondivo-->
+            <button class="hamburger-btn" id="hamburger-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <h1 class="page-title">Panel de Productos</h1>
+            <div class="user-menu">
+                <button class="btn btn-outline btn-sm">
+                    <i class="fas fa-user"></i> Mi Cuenta
+                </button>
+            </div>
+        </div>
+        <!--Contenedor de Pokemon-->
+        <div class="card">
+            <div class="card-header">
+                <h2 class="card-title">Pokémon</h2>
+            </div>
+            <div id="pokemon-container" class="pokemon-grid">
+                <div class="loading">Cargando Pokémon...</div>
+            </div>
+        </div>
+        </main>
+    </div>
+    <script src="../js/fletch.js"></script>
+    <script src="../js/menu.js"></script>
+</body>
+</html>
